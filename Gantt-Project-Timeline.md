@@ -1,1 +1,1 @@
-![Gantt Chart as of 6/3/2020](https://github.com/jcorm714/delivr/blob/master/Gantt-Midterm.PNG)
+![Gantt Chart as of 6/6/2020](https://github.com/jcorm714/delivr/blob/master/Gantt-Midterm.PNG)
