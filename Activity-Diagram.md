@@ -1,1 +1,1 @@
-![Activity Diagram](https://github.com/jcorm714/Naybrr/blob/master/Activity Diagram.png)
+![Activity Diagram](https://github.com/jcorm714/Naybrr/blob/master/Activity%20Diagram.png)
