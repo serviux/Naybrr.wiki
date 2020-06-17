@@ -1,1 +1,0 @@
-![Class Diagram of Tables](https://github.com/jcorm714/Naybrr/blob/master/NaybrrUML.png)
