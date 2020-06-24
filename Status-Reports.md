@@ -13,5 +13,3 @@
 [Status Report - 7](https://github.com/jcorm714/Naybrr/blob/master/Status%20Reports/Week%207%20Status%20Report.docx)
 
 [Status Report - 8](https://github.com/jcorm714/Naybrr/blob/master/Status%20Reports/Week%208%20Status%20Report.docx)
-
-![Status Report - 1](https://github.com/jcorm714/Naybrr/blob/master/Status%20Reports/Week%201%20Status%20Report.docx)
