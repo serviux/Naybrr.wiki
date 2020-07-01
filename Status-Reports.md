@@ -19,4 +19,4 @@
 [Status Report - 7](https://github.com/jcorm714/Naybrr/blob/master/Status%20Reports/Week%207%20Status%20Report.docx) --- [Sequence Diagram](https://github.com/jcorm714/Naybrr/wiki/Sequence-Diagram)
 ***
 
-[Status Report - 8](https://github.com/jcorm714/Naybrr/blob/master/Status%20Reports/Week%208%20Status%20Report.docx) [Gantt Chart](https://github.com/jcorm714/Naybrr/wiki/Gantt-Project-Timeline)
+[Status Report - 8](https://github.com/jcorm714/Naybrr/blob/master/Status%20Reports/Week%208%20Status%20Report.docx) --- [Gantt Chart](https://github.com/jcorm714/Naybrr/wiki/Gantt-Project-Timeline)
