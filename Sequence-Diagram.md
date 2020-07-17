@@ -1,1 +1,1 @@
-![Sequence Diagram for Sample Neighbor](https://github.com/jcorm714/Naybrr/blob/master/Sequence%20Diagram.PNG)
+![Sequence Diagram for Sample Neighbor](https://github.com/jcorm714/Naybrr/blob/master/Docs/Sequence%20Diagram.PNG)
