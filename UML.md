@@ -1,1 +1,1 @@
-![UML Diagram](https://github.com/jcorm714/Naybrr/blob/master/NaybrrUML.png)
+![UML Diagram](https://github.com/jcorm714/Naybrr/blob/master/Docs/NaybrrUML.png)
