@@ -1,1 +1,1 @@
-![Use Case Diagram](https://github.com/jcorm714/Naybrr/blob/master/Use%20Case.PNG)
+![Use Case Diagram](https://github.com/jcorm714/Naybrr/blob/master/Docs/Use%20Case.PNG)
