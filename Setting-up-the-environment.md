@@ -52,3 +52,16 @@ information retrieved from:
 * An oracle account is needed to download the JDK
 * [https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html)
 * I recommend restarting your computer after the installation of Java is complete
+
+# Installing Android Studio
+* Android studio can be installed from: [https://developer.android.com/studio/](https://developer.android.com/studio/)
+* Android studio will install mostly everything for Qt to develop Android apps. 
+* After Android Studio is done installing, make sure the following is installed:
+* Note they can be found under Tools->SDK Manager
+
+![](https://github.com/jcorm714/Naybrr/blob/master/Docs/Pictures/AStudioReq1.png)
+
+![](https://github.com/jcorm714/Naybrr/blob/master/Docs/Pictures/SDKTools.png)
+
+
+* Note the Google USB Driver is only needed if you plan on running on a physical device, not an emulator.
