@@ -18,3 +18,31 @@ information retrieved from:
 ***
 
 * Note: we will not be using MinGW, but it much quicker for testing the install.
+
+## Testing QT installation
+* Run QT Creator
+* create a new project by going to file->new project
+* Select Application (QT) -> Qt Widgets Application
+
+![](https://github.com/jcorm714/Naybrr/blob/master/Docs/Pictures/NewProject.png)
+
+* Give the project a name
+
+![](https://github.com/jcorm714/Naybrr/blob/master/Docs/Pictures/Name.png)
+
+* Note the details page, here this creates the Mainwindow file which is similar to the MainActivity in Android
+
+![](https://github.com/jcorm714/Naybrr/blob/master/Docs/Pictures/MainWindow.png)
+
+* Select the Kit for MinGW, Note: I have more stuff installed, so I might have more kits
+
+![](https://github.com/jcorm714/Naybrr/blob/master/Docs/Pictures/Kits.png)
+
+* Finish and create the project
+* Run the project
+
+![](https://github.com/jcorm714/Naybrr/blob/master/Docs/Pictures/Run.png)
+
+* Application should look like this:
+
+![](https://github.com/jcorm714/Naybrr/blob/master/Docs/Pictures/Application.png)
