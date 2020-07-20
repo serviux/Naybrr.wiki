@@ -12,7 +12,7 @@ information retrieved from:
 
 * Select Installation path
 
-* Select components for MinGW 32-bit, and Android.  Note these can be installed later
+* Select components for MinGW 32-bit, and Android.  Note more can be installed later buy running the installer again
 ![](https://github.com/jcorm714/Naybrr/blob/master/Docs/Pictures/Components.png)
 
 ***
