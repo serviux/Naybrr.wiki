@@ -46,3 +46,9 @@ information retrieved from:
 * Application should look like this:
 
 ![](https://github.com/jcorm714/Naybrr/blob/master/Docs/Pictures/Application.png)
+
+# Installing Java
+* In order for Qt to interact with Android studio, Java 8 needs to be installed.
+* An oracle account is needed to download the JDK
+* [https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html)
+* I recommend restarting your computer after the installation of Java is complete
