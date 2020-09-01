@@ -1,8 +1,21 @@
 The API for this application can be divided into two main parts: users, and items, and their interactions are characterized by the following.
 
 # Users
-* register new user
-* login as user 
+### register new user
+`endpoint?function=ADD_USER&fname=Jane&lname=Doe&email=janedoe@email.com&password=aslsdlsi3@&`
+
+
+### login as user 
+example request:
+
+`endpoint?function=LOGIN&username=test&password=test`
+
+example response:
+
+`{
+   "success":"true"
+ }`
+
 * update user settings 
 * retrieve a list of users by name and zip code
 
