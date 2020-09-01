@@ -4,6 +4,8 @@ The API for this application can be divided into two main parts: users, and item
 ### register new user
 `endpoint?function=ADD_USER&fname=Jane&lname=Doe&email=janedoe@email.com&password=aslsdlsi3@&`
 
+***
+
 
 ### login as user 
 example request:
@@ -16,7 +18,12 @@ example response:
    "success":"true"
  }`
 
-* update user settings 
+***
+
+### update user settings 
+
+***
+
 ### retrieve a list of users by name and zip code
 example request:
 
@@ -45,13 +52,20 @@ example response:
 ]
 ```
 
+***
+
 
 # Items
-* insert item into inventory table
-* update item inside inventory table
-* delete item from inventory table
-* retrieve a list of items by name and zipcode
+### insert item into inventory table
+***
+### update item inside inventory table
+***
+### delete item from inventory table
+***
+### retrieve a list of items by name and zipcode
+***
 
 # Purchasing
-* insert list of items into an finalized order in the db
+### insert list of items into an finalized order in the db
+***
 
