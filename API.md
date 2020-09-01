@@ -17,7 +17,34 @@ example response:
  }`
 
 * update user settings 
-* retrieve a list of users by name and zip code
+### retrieve a list of users by name and zip code
+example request:
+
+`endpoint?function=FIND_USER&search=test&zipcode=12345`
+
+example response: 
+```javascript
+[
+  {
+    "db_id": "1",
+    "name": "Salt",
+    "desc": "Lorem Ipsum",
+    "price": "$4.99",
+    "quantity": "5",
+    "imPath": "s3/bucket/img.jpg"
+  },
+   {
+    "db_id": "2",
+    "name": "Sugar",
+    "desc": "Lorem Ipsum",
+    "price": "$4.99",
+    "quantity": "5",
+    "imPath": "s3/bucket/img.jpg"
+  },
+  ...
+]
+```
+
 
 # Items
 * insert item into inventory table
