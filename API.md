@@ -102,7 +102,7 @@ example request:
   },
   ...
 ]
-
+```
 
 # Items
 ### insert item into inventory table
