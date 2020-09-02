@@ -2,7 +2,22 @@ The API for this application can be divided into two main parts: users, and item
 
 # Users
 ### register new user
-`endpoint?function=ADD_USER&fname=Jane&lname=Doe&email=janedoe@email.com&password=aslsdlsi3@&`
+addr2 does not have to be filled, so any request that does not fill in the addr2 will the string nil
+
+example request:
+
+`endpoint?function=ADD_USER&fname=Jane&lname=Doe&email=janedoe@email.com&password=aslsdlsi3@&addr1=1 New England Tech Blvd&addr2=nil&city=Warwick&state=RI&zipcode=12345`
+
+example response:
+
+on unsuccessful registration a -1 for user id is returned
+
+
+```javascript
+{
+  "user_id": 123
+}
+```
 
 ***
 
