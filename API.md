@@ -29,9 +29,11 @@ example request:
 
 example response:
 
-`{
+```javascript
+{
    "success":"true"
- }`
+}
+```
 
 ***
 
