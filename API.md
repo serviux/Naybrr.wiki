@@ -38,6 +38,13 @@ example response:
 ***
 
 ### update user settings 
+`endpoint?function=ADD_USER&fname=Jane&lname=Doe&email=janedoe@email.com&password=aslsdlsi3@&addr1=1 New England Tech Blvd&addr2=nil&city=Warwick&state=RI&zipcode=12345`
+
+```javascript
+{
+    "success":"true"
+}
+```
 
 ***
 
@@ -46,7 +53,48 @@ example request:
 
 `endpoint?function=FIND_USER&search=test&zipcode=12345`
 
+```javascript
+[
+  {
+    "user_id": 123,
+    "username": "test"
+  },
+  {
+    "user_id": 1234,
+    "username": "user1"
+  },
+  {
+    "user_id": 232,
+    "username": "test1"
+  },
+  {
+    "user_id": 213,
+    "username": "josh"
+  }
+]
+```
+
+
+***
+
+
+### find user inventory
+`endpoint?function=FIND_USER&search=test&zipcode=12345 `
+
+
+# Items
+### insert item into inventory table
+***
+### update item inside inventory table
+***
+### delete item from inventory table
+***
+### retrieve a list of items by name and zipcode
+
+endpoint?function=FIND_ITEM&search=test&zipcode=12345
+
 example response: 
+
 ```javascript
 [
   {
@@ -68,18 +116,6 @@ example response:
   ...
 ]
 ```
-
-***
-
-
-# Items
-### insert item into inventory table
-***
-### update item inside inventory table
-***
-### delete item from inventory table
-***
-### retrieve a list of items by name and zipcode
 ***
 
 # Purchasing
