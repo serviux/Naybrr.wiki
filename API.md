@@ -111,6 +111,26 @@ example request:
 ***
 ### delete item from inventory table
 ***
+
+### find singular item
+example request:
+
+`endpoint?function=FIND_ITEM&itemId=1`
+
+example response:
+
+
+```javascript
+ {
+    "db_id": "1",
+    "name": "Salt",
+    "desc": "Lorem Ipsum",
+    "price": "$4.99",
+    "quantity": "5",
+    "imPath": "s3/bucket/img.jpg"
+  }
+```
+***
 ### retrieve a list of items by name and zipcode
 
 endpoint?function=FIND_ITEM&search=test&zipcode=12345
