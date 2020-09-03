@@ -106,10 +106,44 @@ example request:
 
 # Items
 ### insert item into inventory table
+
+example request: 
+
+
+`endpoint?function=ADD_ITEM&accountId=1&itemName=Salt&Price=4.99&quantity=7&imgPath=s3:/img&description=lorem ipsum dos ilar simet`
+
+example response
+```javascript
+{
+    "success":123
+}
+```
 ***
 ### update item inside inventory table
+
+example request:
+
+`endpoint?function=UPDATE_ITEM&itemId=1&accountId=1&itemName=Salt&Price=4.99&quantity=7&imgPath=s3:/img&description=lorem ipsum dos ilar simet`
+
+```javascript
+
+{
+    "success":"true"
+}
+```
+
 ***
 ### delete item from inventory table
+example request:
+`endpoint?function=DEL_ITEM&itemId=1`
+
+example response
+
+```javascript
+{
+  "success":"true"
+}
+```
 ***
 
 ### find singular item
