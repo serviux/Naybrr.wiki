@@ -239,3 +239,20 @@ https://naybrr.herokuapp.com/order?function=order_item&itemId=9&accountId=3&quan
     "quantity": "1"
   }
 ```
+### Checking order info.
+***
+
+
+https://naybrr.herokuapp.com/status?function=order_info&orderId=6
+
+```javascript
+  {
+    "orderid": 8,
+    "itemid": "9"
+    "itemname": "Salt"
+    "quantity": 1,
+    "price": 2.50,
+    "accountid": 2, (this is the seller account)
+    "dateordered": 2020-09-18
+  }
+```
