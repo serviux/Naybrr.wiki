@@ -25,7 +25,7 @@ on unsuccessful registration a -1 for user id is returned
 ### login as user 
 example request:
 
-https://naybrr.herokuapp.com/login?function=login&username=test&password=test
+https://naybrr.herokuapp.com/login?function=login&username=test&password=1234
 
 example response:
 
