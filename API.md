@@ -140,7 +140,7 @@ https://naybrr.herokuapp.com/nearby?function=find_user&zip=12345
 example request: 
 
 
-`endpoint?function=ADD_ITEM&accountId=1&itemName=Salt&Price=4.99&quantity=7&imgPath=s3:/img&description=lorem ipsum dos ilar simet`
+https://naybrr.herokuapp.com/newItem?function=add_item&accountId=1&itemName=Salt&Price=4.99&quantity=7&imgPath=s3:/img&description=lorem ipsum dos ilar simet`
 
 example response
 ```javascript
