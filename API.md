@@ -230,7 +230,7 @@ example response:
 ***
 
 
-https://naybrr.herokuapp.com/order?function=order_item&itemId=9&accountid=3&quantity=1
+https://naybrr.herokuapp.com/order?function=order_item&itemId=9&accountId=3&quantity=1
 
 ```javascript
   {
