@@ -153,7 +153,7 @@ example response
 
 example request:
 
-https://naybrr.herokuapp.com/updateItem?function=update_item&itemId=9&accountId=1&itemName=Salt&Price=4.99&quantity=7&imgPath=s3:/img&description=lorem%20ipsum
+https://naybrr.herokuapp.com/updateItem?function=update_item&itemId=9&accountId=3&itemName=Salt&Price=4.99&quantity=7&imgPath=s3:/img&description=lorem%20ipsum
 
 ```javascript
 
