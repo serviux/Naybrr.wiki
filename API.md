@@ -140,7 +140,7 @@ https://naybrr.herokuapp.com/neighbor?function=neighbor&username=jam
 example request: 
 
 
-https://naybrr.herokuapp.com/newItem?function=add_item&accountId=1&itemName=Salt&Price=4.99&quantity=7&imgPath=s3:/img&description=lorem%20ipsum
+https://naybrr.herokuapp.com/newItem?function=add_item&accountId=3&itemName=Candy&Price=5.50&quantity=4&imgPath=s3:/img&description=chocolate%20candy
 
 example response
 ```javascript
