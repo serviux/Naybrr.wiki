@@ -233,7 +233,9 @@ example response:
 https://naybrr.herokuapp.com/order?function=order_item&itemId=9&accountid=3&quantity=1
 
 ```javascript
-{
-    "success":"true"
-}
+  {
+    "orderid": 2,
+    "accountid": "16"
+    "quantity": "1"
+  }
 ```
