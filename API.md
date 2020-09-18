@@ -165,6 +165,7 @@ https://naybrr.herokuapp.com/updateItem?function=update_item&itemId=9&accountId=
 ***
 ### delete item from inventory table
 example request:
+
 https://naybrr.herokuapp.com/delete?function=delete_item&itemId=1
 
 example response
@@ -179,7 +180,7 @@ example response
 ### find singular item
 example request:
 
-`endpoint?function=FIND_ITEM&itemId=1`
+https://naybrr.herokuapp.com/item?function=find_item&itemId=4
 
 example response:
 
