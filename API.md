@@ -226,10 +226,12 @@ example response:
 ***
 
 # Purchasing
-### insert list of items into an finalized order in the db
+### insert item into an order for purchase.
 ***
 
-`order?userId=1&items=1,2,3,4`
+
+https://naybrr.herokuapp.com/order?function=order_item&itemId=9&accountid=3&quantity=1
+
 ```javascript
 {
     "success":"true"
