@@ -39,7 +39,7 @@ example response:
 
 ### update user settings 
 
-https://naybrr.herokuapp.com/update?function=update_user&usernameJDoe&email=janedoe@email.com&password=aslsdlsi3@&line1=1 New England Tech Blvd&line2=nil&city=Warwick&state=RI&zip=12345`
+https://naybrr.herokuapp.com/update?function=update_user&usernameJDoe&email=janedoe@email.com&password=aslsdlsi3@&line1=1%20New%20England%20Tech%20Blvd&line2=nil&city=Warwick&state=RI&zip=12345
 
 ```javascript
 {
