@@ -198,3 +198,9 @@ example response:
 ### insert list of items into an finalized order in the db
 ***
 
+`order?userId=1&items=1,2,3,4`
+```javascript
+{
+    "success":"true"
+}
+```
