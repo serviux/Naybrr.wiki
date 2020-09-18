@@ -52,7 +52,7 @@ https://naybrr.herokuapp.com/update?function=update_user&usernameJDoe&email=jane
 ### retrieve a list of users by name and zip code
 example request:
 
-https://naybrr.herokuapp.com/find?function=find&search=test&zipcode=12345
+https://naybrr.herokuapp.com/find?function=find&search=test&zip=12345
 
 ```javascript
 [
@@ -81,7 +81,7 @@ https://naybrr.herokuapp.com/find?function=find&search=test&zipcode=12345
 ### retrieve a list of users by zip code
 example request:
 
-https://naybrr.herokuapp.com/nearby?function=find_user&zipcode=12345
+https://naybrr.herokuapp.com/nearby?function=find_user&zip=12345
 
 ```javascript
 [
