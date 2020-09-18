@@ -109,7 +109,7 @@ https://naybrr.herokuapp.com/nearby?function=find_user&zip=12345
 
 
 ### find user inventory
-`endpoint?function=USER_INVENTORY&search=test&zipcode=12345 `
+https://naybrr.herokuapp.com/neighbor?function=neighbor&search=jam
 
 
 ```javascript
