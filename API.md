@@ -25,7 +25,7 @@ on unsuccessful registration a -1 for user id is returned
 ### login as user 
 example request:
 
-https://naybrr.herokuapp.com/new?function=login&username=test&password=test
+https://naybrr.herokuapp.com/login?function=login&username=test&password=test
 
 example response:
 
@@ -38,7 +38,7 @@ example response:
 ***
 
 ### update user settings 
-`endpoint?function=ADD_USER&fname=Jane&lname=Doe&email=janedoe@email.com&password=aslsdlsi3@&addr1=1 New England Tech Blvd&addr2=nil&city=Warwick&state=RI&zipcode=12345`
+
 
 ```javascript
 {
