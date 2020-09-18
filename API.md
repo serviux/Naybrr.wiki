@@ -165,7 +165,7 @@ https://naybrr.herokuapp.com/updateItem?function=update_item&itemId=9&accountId=
 ***
 ### delete item from inventory table
 example request:
-`endpoint?function=DEL_ITEM&itemId=1`
+https://naybrr.herokuapp.com/delete?function=delete_item&itemId=1`
 
 example response
 
