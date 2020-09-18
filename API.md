@@ -198,7 +198,7 @@ example response:
 ***
 ### retrieve a list of items by name and zipcode
 
-endpoint?function=FIND_ITEM&search=test&zipcode=12345
+https://naybrr.herokuapp.com/search?function=search_item&search=sugar&zip=02201
 
 example response: 
 
