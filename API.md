@@ -59,19 +59,19 @@ https://naybrr.herokuapp.com/find?function=find&search=jdoe&zip=12345
 ```javascript
 [
   {
-    "user_id": 123,
+    "accountid": 123,
     "username": "test"
   },
   {
-    "user_id": 1234,
+    "accountid": 1234,
     "username": "user1"
   },
   {
-    "user_id": 232,
+    "accountid": 232,
     "username": "test1"
   },
   {
-    "user_id": 213,
+    "accountid": 213,
     "username": "josh"
   }
 ]
@@ -88,19 +88,19 @@ https://naybrr.herokuapp.com/nearby?function=find_user&zip=12345
 ```javascript
 [
   {
-    "user_id": 123,
+    "accountid": 123,
     "username": "test"
   },
   {
-    "user_id": 1234,
+    "accountid": 1234,
     "username": "user1"
   },
   {
-    "user_id": 232,
+    "accountid": 232,
     "username": "test1"
   },
   {
-    "user_id": 213,
+    "accountid": 213,
     "username": "josh"
   }
 ]
@@ -117,20 +117,20 @@ https://naybrr.herokuapp.com/neighbor?function=neighbor&username=jam
 ```javascript
 [
   {
-    "db_id": "1",
-    "name": "Salt",
-    "desc": "Lorem Ipsum",
+    "itemid": "1",
+    "itemname": "Salt",
+    "description": "Lorem Ipsum",
     "price": "$4.99",
     "quantity": "5",
-    "imPath": "s3/bucket/img.jpg"
+    "imagepath": "s3/bucket/img.jpg"
   },
    {
-    "db_id": "2",
-    "name": "Sugar",
-    "desc": "Lorem Ipsum",
+    "itemid": "2",
+    "itemname": "Sugar",
+    "description": "Lorem Ipsum",
     "price": "$4.99",
     "quantity": "5",
-    "imPath": "s3/bucket/img.jpg"
+    "imagePath": "s3/bucket/img.jpg"
   },
   ...
 ]
@@ -147,7 +147,8 @@ https://naybrr.herokuapp.com/newItem?function=add_item&accountId=3&itemName=Cand
 example response
 ```javascript
 {
-    "success":123
+    "itemid":123
+    "accountid":1
 }
 ```
 ***
@@ -188,13 +189,13 @@ example response:
 
 
 ```javascript
- {
-    "db_id": "1",
-    "name": "Salt",
-    "desc": "Lorem Ipsum",
+  {
+    "itemid": "1",
+    "itemname": "Salt",
+    "description": "Lorem Ipsum",
     "price": "$4.99",
     "quantity": "5",
-    "imPath": "s3/bucket/img.jpg"
+    "imagepath": "s3/bucket/img.jpg"
   }
 ```
 ***
@@ -207,20 +208,20 @@ example response:
 ```javascript
 [
   {
-    "db_id": "1",
-    "name": "Salt",
-    "desc": "Lorem Ipsum",
+    "itemid": "1",
+    "itemname": "Salt",
+    "description": "Lorem Ipsum",
     "price": "$4.99",
     "quantity": "5",
-    "imPath": "s3/bucket/img.jpg"
+    "imagepath": "s3/bucket/img.jpg"
   },
    {
-    "db_id": "2",
-    "name": "Sugar",
-    "desc": "Lorem Ipsum",
+    "itemid": "2",
+    "itemname": "Sugar",
+    "description": "Lorem Ipsum",
     "price": "$4.99",
     "quantity": "5",
-    "imPath": "s3/bucket/img.jpg"
+    "imagePath": "s3/bucket/img.jpg"
   },
   ...
 ]
