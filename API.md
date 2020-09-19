@@ -10,12 +10,12 @@ https://naybrr.herokuapp.com/new?function=new_user&username=JDoe&email=janedoe@e
 
 example response:
 
-on unsuccessful registration a -1 for user id is returned
+on unsuccessful registration a -1 for accountid is returned
 
 
 ```javascript
 {
-  "user_id": 123
+  "accountid": 123
 }
 ```
 
@@ -29,9 +29,11 @@ https://naybrr.herokuapp.com/login?function=login&username=test&password=1234
 
 example response:
 
+on unsuccessful login a -1 for accountid is returned
+
 ```javascript
 {
-   "success":"true"
+   "accountid": 123
 }
 ```
 
