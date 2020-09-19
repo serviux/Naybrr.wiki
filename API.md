@@ -6,7 +6,7 @@ addr2 does not have to be filled, so any request that does not fill in the addr2
 
 example request:
 
-https://naybrr.herokuapp.com/new?function=new_user&username=JDoe&email=janedoe@email.com&password=aslsdlsi3@&line1=1%20New%20England%20Tech%20Blvd&line2=nil&city=Warwick&state=RI&zip=12345
+https://naybrr.herokuapp.com/new?function=new_user&username=JDoe&email=janedoe@email.com&password=aslsdlsi3@&line1=1%20New%20England%20Tech%20Blvd&line2=&city=Warwick&state=RI&zip=12345
 
 example response:
 
