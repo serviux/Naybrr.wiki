@@ -235,7 +235,7 @@ https://naybrr.herokuapp.com/order?function=order_item&itemId=9&accountId=3&quan
 ```javascript
   {
     "orderid": 2,
-    "accountid": "16"
+    "accountid": "16" (Seller account)
     "quantity": "1"
   }
 ```
