@@ -54,7 +54,7 @@ https://naybrr.herokuapp.com/update?function=update_user&usernameJDoe&email=jane
 ### retrieve a list of users by name and zip code
 example request:
 
-https://naybrr.herokuapp.com/find?function=find&search=jdoe&zip=12345
+https://naybrr.herokuapp.com/find?function=find&search=jdoe&zip=12345&accountId=16
 
 ```javascript
 [
