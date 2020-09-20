@@ -111,7 +111,7 @@ https://naybrr.herokuapp.com/nearby?function=find_user&zip=12345
 
 
 ### find user inventory
-https://naybrr.herokuapp.com/neighbor?function=neighbor&username=jam
+https://naybrr.herokuapp.com/neighbor?function=neighbor&accountId=3
 
 
 ```javascript
@@ -199,9 +199,24 @@ example response:
   }
 ```
 ***
+### find zipcode by account
+example request:
+
+https://naybrr.herokuapp.com/zipcode?function=find_zip&accountId=4
+
+example response:
+
+
+```javascript
+  {
+    "zip": "02201"
+  }
+```
+***
+
 ### retrieve a list of items by name and zipcode
 
-https://naybrr.herokuapp.com/search?function=search_item&search=sugar&zip=02201
+https://naybrr.herokuapp.com/search?function=search_item&accountId=6&search=sugar&zip=02201
 
 example response: 
 
