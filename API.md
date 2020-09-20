@@ -76,6 +76,26 @@ https://naybrr.herokuapp.com/find?function=find&search=jdoe&zip=12345
   }
 ]
 ```
+***
+
+
+### find user info
+https://naybrr.herokuapp.com/info?function=user_info&accountId=3
+
+
+```javascript
+[
+  {
+    "username": "test",
+    "accountid": 1,
+    "line1": "3 Main Street",
+    "line2": "Apt 1",
+    "city": "Providence",
+    "state": "RI"
+    "zip": "04050"
+  }
+]
+```
 
 
 ***
