@@ -202,7 +202,7 @@ example response:
 ### find zipcode by account
 example request:
 
-https://naybrr.herokuapp.com/zipcode?function=find_zip&accountId=4
+https://naybrr.herokuapp.com/zipcode?function=find_zip&accountId=6
 
 example response:
 
