@@ -41,7 +41,7 @@ on unsuccessful login a -1 for accountid is returned
 
 ### update user settings 
 
-https://naybrr.herokuapp.com/update?function=update_user&accountId=16&email=janedoe@email.com&password=aslsdlsi3@&line1=1%20New%20England%20Tech%20Blvd&line2=&city=Warwick&state=RI&zip=12345
+https://naybrr.herokuapp.com/update?function=update_user&accountId=16&email=janedoe@email.com&line1=1%20New%20England%20Tech%20Blvd&line2=&city=Warwick&state=RI&zip=12345
 
 ```javascript
 {
