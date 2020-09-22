@@ -14,9 +14,11 @@ users, you can sign up using the 02893 zip-code. If you have created a user in a
 
 Additionally, I would recommend making two user accounts to test, since,  a user cannot see their own items.
 
+```
 Test users:
 username: josh
 password: password
 
 username: josh2
 password: password4
+```
