@@ -1,7 +1,3 @@
-This project has two main parts to it. 
-
-The mobile app, and the Restful application
-
 
 # Mobile App
 
